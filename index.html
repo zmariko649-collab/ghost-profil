@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Zoumana Mariko — Développeur & Créateur numérique (Ghostz223)</title>
+  <meta name="description" content="Portfolio de Zoumana Mariko (Ghostz223) : lycéen et créateur numérique passionné par le développement Android, le web, l'intelligence artificielle, Linux et la cybersécurité. Je transforme mes idées en projets numériques.">
+  <meta name="author" content="Zoumana Mariko">
+  <meta name="keywords" content="Zoumana Mariko, Ghostz223, développeur, portfolio, Android, IA, Linux, Termux, cybersécurité, web">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#06080f">
+  <link rel="canonical" href="https://ghost-profil.freebuff.site/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zoumana Mariko — Développeur & Créateur numérique">
+  <meta property="og:description" content="Je transforme mes idées en projets numériques. Portfolio : Android, Web, IA, Linux & Cybersécurité.">
+  <meta property="og:url" content="https://ghost-profil.freebuff.site/">
+  <meta property="og:image" content="https://ghost-profil.freebuff.site/assets/og.svg">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Ghostz223 — Portfolio">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Zoumana Mariko — Développeur & Créateur numérique">
+  <meta name="twitter:description" content="Je transforme mes idées en projets numériques. Android, Web, IA, Linux & Cybersécurité.">
+  <meta name="twitter:image" content="https://ghost-profil.freebuff.site/assets/og.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Données structurées (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zoumana Mariko",
+    "alternateName": "Ghostz223",
+    "description": "Lycéen et créateur numérique passionné par le développement logiciel, Android, l'intelligence artificielle, Linux et la cybersécurité.",
+    "url": "https://ghost-profil.freebuff.site/",
+    "email": "mailto:zmariko9087@gmail.com",
+    "knowsAbout": ["Développement Android", "Développement web", "Intelligence artificielle", "Linux", "Cybersécurité", "Python", "Kotlin", "JavaScript"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Barre de progression au scroll -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner" aria-label="Navigation principale">
+      <a href="#home" class="logo" aria-label="Ghostz223 — retour à l'accueil">
+        <span class="logo-mark"><span>Z</span></span>
+        <span>Ghostz223<span class="logo-cursor">_</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" data-target="home">Accueil</a></li>
+        <li><a href="#apropos" data-target="apropos">À propos</a></li>
+        <li><a href="#projets" data-target="projets">Projets</a></li>
+        <li><a href="#services" data-target="services">Services</a></li>
+        <li><a href="#contact" data-target="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-primary btn-desk" id="cv-btn">
+          Télécharger mon CV<span class="soon">bientôt</span>
+        </a>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="#home" data-target="home">Accueil</a>
+    <a href="#apropos" data-target="apropos">À propos</a>
+    <a href="#projets" data-target="projets">Projets</a>
+    <a href="#services" data-target="services">Services</a>
+    <a href="#contact" data-target="contact">Contact</a>
+    <div class="menu-socials" id="menu-socials"></div>
+    <a href="#" class="btn btn-primary" id="cv-btn-mobile">Télécharger mon CV<span class="soon">bientôt</span></a>
+  </div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow g1" aria-hidden="true"></div>
+      <div class="hero-glow g2" aria-hidden="true"></div>
+      <canvas id="particles" aria-hidden="true"></canvas>
+
+      <div class="container hero-inner">
+        <div>
+          <span class="hero-badge reveal"><span class="status-dot" aria-hidden="true"></span>disponible pour de nouvelles idées</span>
+          <h1 class="reveal" style="--d:.05s">Zoumana <span class="grad">Mariko</span></h1>
+          <p class="hero-tagline reveal" style="--d:.1s">
+            <span class="hl">Développeur</span><span class="sep">•</span>
+            Créateur numérique<span class="sep">•</span>
+            Passionné d'IA &amp; Cybersécurité
+          </p>
+          <p class="hero-text reveal" style="--d:.15s">
+            Lycéen passionné de tech — j'apprends en construisant des apps, des outils web et des expérimentations autour de l'IA, de Linux et de la cybersécurité.
+          </p>
+
+          <div class="hero-cta reveal" style="--d:.2s">
+            <a href="#projets" class="btn btn-primary">
+              Voir mes projets
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Me contacter</a>
+          </div>
+
+          <div class="hero-socials reveal" style="--d:.25s">
+            <span class="label">retrouve-moi :</span>
+            <div id="hero-socials" style="display:flex;gap:12px"></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.15s">
+          <div class="terminal-card">
+            <div class="terminal-bar">
+              <span class="t-dot" aria-hidden="true"></span>
+              <span class="t-dot" aria-hidden="true"></span>
+              <span class="t-dot" aria-hidden="true"></span>
+              <span class="t-title">ghost-lab — zsh</span>
+            </div>
+            <div class="terminal-body" id="terminal-body" aria-label="Terminal de présentation"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= À PROPOS + COMPÉTENCES ================= -->
+    <section class="section" id="apropos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="dot"></span>à propos</span>
+          <h2 class="section-title">Qui suis-<span class="grad">je</span> ?</h2>
+          <p class="section-sub">Un jeune développeur autodidacte qui apprend en construisant.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <div class="avatar"><span class="monogram">ZM</span></div>
+            <h3>Zoumana Mariko</h3>
+            <p class="role">ghostz223@ghost-lab</p>
+            <div class="about-stats-mini">
+              <div><b>7</b><span>projets</span></div>
+              <div><b>16</b><span>technos</span></div>
+              <div><b>∞</b><span>curiosité</span></div>
+            </div>
+          </div>
+
+          <div class="about-text reveal" style="--d:.1s">
+            <p>Je suis <strong>lycéen</strong> et passionné d'informatique : <span class="accent">le code, l'expérimentation et l'apprentissage en autonomie</span>. J'explore le <strong>développement Android</strong>, le <strong>web</strong>, <strong>Python</strong>, <strong>Linux</strong>, <strong>Termux</strong>, les <strong>APIs d'IA</strong>, les <strong>bases de données</strong> et la <strong>cybersécurité</strong>.</p>
+            <p>Je préfère apprendre <strong>en construisant</strong> plutôt qu'en restant dans la théorie : applications éducatives, outils utilisant l'IA, plateformes web, bots et scripts.</p>
+            <div class="about-quote">Mon objectif : continuer à progresser et transformer progressivement mes idées en véritables produits numériques.</div>
+            <div class="about-stack">
+              <h4>Technologies que j'explore</h4>
+              <div class="tech-chips" id="tech-chips"></div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="block-title reveal">Compétences</h3>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= PROJETS ================= -->
+    <section class="section" id="projets">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="dot"></span>projets</span>
+          <h2 class="section-title">Mes <span class="grad">projets</span> personnels</h2>
+          <p class="section-sub">Des prototypes et expérimentations que je fais évoluer au fil de mon apprentissage.</p>
+        </div>
+
+        <div class="filters reveal" id="filters" role="group" aria-label="Filtrer les projets par catégorie"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES + PARCOURS ================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="dot"></span>services</span>
+          <h2 class="section-title">Services &amp; <span class="grad">parcours</span></h2>
+          <p class="section-sub">Sites web pour boutiques, ma boutique GhostHub et les étapes de mon apprentissage.</p>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+
+        <h3 class="block-title reveal">Mon parcours</h3>
+        <ul class="journey" id="timeline"></ul>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow"><span class="dot"></span>contact</span>
+          <h2 class="section-title">Une idée ? Un projet ? <span class="grad">Parlons-en.</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="lead">Construisons quelque chose <span class="grad">ensemble</span>.</p>
+            <p>Un projet scolaire, une idée d'application, une collaboration, ou simplement un échange sur la tech : mon labo est ouvert aux nouvelles idées.</p>
+
+            <div class="contact-channels" id="contact-channels"></div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" style="--d:.1s" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="cf-name">Nom <span>*</span></label>
+                <input type="text" id="cf-name" name="name" placeholder="Ton nom" autocomplete="name" required>
+                <span class="err">Au moins 2 caractères.</span>
+              </div>
+              <div class="field">
+                <label for="cf-email">Email <span>*</span></label>
+                <input type="email" id="cf-email" name="email" placeholder="ton@email.com" autocomplete="email" required>
+                <span class="err">Adresse email invalide.</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-message">Message <span>*</span></label>
+              <textarea id="cf-message" name="message" rows="4" placeholder="Parle-moi de ton projet ou de ton idée..." required></textarea>
+              <span class="err">Au moins 10 caractères.</span>
+            </div>
+            <!-- Anti-spam (honeypot) : laissé vide par les humains -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="cf-website">Ne pas remplir</label>
+              <input type="text" id="cf-website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Envoyer le message
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark"><span>Z</span></span>
+        <span>Ghostz223<span class="logo-cursor">_</span></span>
+      </a>
+      <ul class="footer-links" id="footer-links"></ul>
+      <p class="footer-copy">© <span id="year">2026</span> Zoumana Mariko. Tous droits réservés.
+        <small>Built with <span class="heart">♥</span> curiosity &amp; code.</small>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Barre d'onglets (mobile, mode app) -->
+  <nav class="app-tabs" aria-label="Navigation mobile">
+    <button class="app-tab" data-target="home" aria-current="page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg>
+      Accueil
+    </button>
+    <button class="app-tab" data-target="apropos">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+      À propos
+    </button>
+    <button class="app-tab" data-target="projets">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></svg>
+      Projets
+    </button>
+    <button class="app-tab" data-target="services">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+      Services
+    </button>
+    <button class="app-tab" data-target="contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 8.4 5.6a1.5 1.5 0 0 0 1.2 0L21 7"/></svg>
+      Contact
+    </button>
+  </nav>
+
+  <!-- Bouton retour en haut -->
+  <button id="back-top" aria-label="Retour en haut de page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
