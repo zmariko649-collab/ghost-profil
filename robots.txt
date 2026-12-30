@@ -1,0 +1,6 @@
+# Ghostz223 — Portfolio de Zoumana Mariko
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ghost-profil.freebuff.site/sitemap.xml
